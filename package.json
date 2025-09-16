@@ -27,7 +27,7 @@
         "primeicons": "^6.0.1",
         "primevue": "3.39.0",
         "quill": "^2.0.2",
-        "sweetalert2": "^11.10.5",
+        "sweetalert2": "^11.22.4",
         "to-words": "^4.0.0",
         "vue-advanced-cropper": "^2.8.8"
     },
